@@ -1,41 +1,47 @@
-# TeamForge AI 🤖
+# 🤖 TeamForge AI
 
-AI-powered Team Formation and Decision Support Platform
+> **AI-Powered Team Formation & Decision Support Platform**
 
-## 📌 Project Overview
+TeamForge AI is an AI-powered web platform that automatically recommends the most suitable project team by analyzing candidate skills, proficiency levels, role requirements, and compatibility scores.
 
-TeamForge AI is a web-based platform that helps create the most suitable project teams using artificial intelligence.
-
-Instead of manually evaluating team members, the system analyzes users' skills, proficiency levels, and project role requirements to recommend the best candidates for each role. It also provides an overall team quality score and explains why each candidate was selected.
-
-This project was developed as the final Capstone Project for the ECS Data Science & Artificial Intelligence Program.
+Developed as the **Capstone Project** for the **ECS Data Science & Artificial Intelligence Program**.
 
 ---
 
-## ✨ Features
+# 📌 Project Overview
 
-- User authentication (JWT)
-- User registration & login
-- Project creation
-- Required skill definition
-- Required role definition
-- AI-assisted team recommendation
-- Candidate-role matching
-- Team quality analysis
-- Skill coverage analysis
-- Recommended and unselected candidate reports
+Building an effective project team is often a difficult and time-consuming process. Project managers need to evaluate candidates' technical skills, experience, and role compatibility manually.
+
+TeamForge AI automates this process by analyzing user skills, proficiency levels, and project requirements to recommend the most suitable team while providing transparent matching explanations and team quality analysis.
 
 ---
 
-## 🛠 Technologies
+# ✨ Key Features
 
-### Frontend
+- 🔐 Secure User Authentication (JWT)
+- 👤 User Registration & Login
+- 📁 Project Management
+- 🎯 Required Skill Definition
+- 👥 Required Role Definition
+- 🤖 AI-Based Candidate Recommendation
+- 📊 Team Quality Score
+- 📈 Skill Coverage Analysis
+- 💡 Explainable AI Matching Reasons
+- 📋 Recommended & Unselected Candidate Analysis
+
+---
+
+# 🛠️ Technologies
+
+## Frontend
+
 - React
 - Vite
 - JavaScript
 - Axios
 
-### Backend
+## Backend
+
 - FastAPI
 - SQLAlchemy
 - SQLite
@@ -44,88 +50,136 @@ This project was developed as the final Capstone Project for the ECS Data Scienc
 
 ---
 
-## 🧠 AI Matching Logic
+# 🧠 AI Matching Logic
 
-The recommendation system evaluates candidates according to:
+The recommendation engine evaluates every candidate according to multiple criteria:
 
-- Skill compatibility
-- Skill level
-- Required project roles
-- Role suitability
-- Team balance
-- Overall project coverage
+- ✅ Skill Matching Score
+- ✅ Skill Proficiency Level
+- ✅ Required Project Roles
+- ✅ Role–Candidate Compatibility
+- ✅ Team Balance
+- ✅ Overall Skill Coverage
 
-Each candidate receives a compatibility score, and the system recommends the most suitable team.
-
----
-
-## 📸 Screenshots
-
-### Dashboard
-
-(Add dashboard screenshot)
-
-### Project Creation
-
-(Add project creation screenshot)
-
-### AI Team Recommendation
-
-(Add recommendation screenshot)
-
-### Team Analysis
-
-(Add analysis screenshot)
+The system calculates a compatibility score for every candidate and recommends the optimal project team together with explainable matching reasons.
 
 ---
 
-## 🚀 Installation
+# 📸 Screenshots
 
-### Backend
+## Dashboard
+
+> *(Add Dashboard Screenshot)*
+
+---
+
+## Create Project
+
+> *(Add Project Creation Screenshot)*
+
+---
+
+## AI Team Recommendation
+
+> *(Add Recommendation Result Screenshot)*
+
+---
+
+## Team Analysis
+
+> *(Add Analysis Screenshot)*
+
+---
+
+# 🚀 Installation
+
+## Clone Repository
+
+```bash
+git clone https://github.com/rabiaeken/teamforge-ai.git
+```
+
+## Backend
 
 ```bash
 cd backend
+
 pip install -r requirements.txt
+
 uvicorn main:app --reload
 ```
 
-### Frontend
+## Frontend
 
 ```bash
 cd frontend
+
 npm install
+
 npm run dev
 ```
 
 ---
 
-## 📂 Project Structure
+# 📂 Project Structure
 
 ```
-TeamForgeAI/
+TeamForgeAI
 │
-├── backend/
+├── backend
+│   ├── app
+│   ├── database
+│   ├── models
+│   ├── routers
+│   └── ...
 │
-├── frontend/
+├── frontend
+│   ├── src
+│   ├── components
+│   ├── pages
+│   └── ...
 │
 └── README.md
 ```
 
 ---
 
-## 🎯 Future Improvements
+# 📈 Performance
 
-- Machine Learning based recommendation engine
-- Team personality compatibility analysis
-- Collaboration history evaluation
-- Project success prediction
-- Explainable AI recommendations
-- Multi-project optimization
+Current capabilities:
+
+- 🎯 AI Candidate Matching
+- 👥 Automatic Team Recommendation
+- 📊 Team Quality Analysis
+- 📈 Skill Coverage Analysis
+- 💬 Explainable Recommendation Reasons
 
 ---
 
-## 👩‍💻 Developer
+# 🔮 Future Improvements
 
-Rabia Ceyda Eken
+- Machine Learning–based Recommendation Engine
+- Personality Compatibility Analysis
+- Collaboration History Evaluation
+- Explainable AI Recommendation Models
+- Multi-Project Team Optimization
+- Real-Time Collaboration Support
+- Intelligent Project Success Prediction
 
-ECS Capstone Project
+---
+
+# 👩‍💻 Developer
+
+**Rabia Ceyda Eken**
+
+Computer Engineering Student
+
+ECS Data Science & Artificial Intelligence Program
+
+Capstone Project – 2026
+
+---
+
+# ⭐ Project Goal
+
+TeamForge AI aims to simplify the team formation process by leveraging artificial intelligence to recommend balanced, compatible, and high-performing project teams while providing transparent decision support for project managers.
