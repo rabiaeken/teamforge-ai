@@ -69,25 +69,25 @@ The system calculates a compatibility score for every candidate and recommends t
 
 ## Dashboard
 
-> *(Add Dashboard Screenshot)*
+> <img width="948" height="494" alt="image" src="https://github.com/user-attachments/assets/6c1714ae-beab-4361-8d27-d5f33ac74a6b" />
 
 ---
 
 ## Create Project
 
-> *(Add Project Creation Screenshot)*
+> <img width="953" height="490" alt="image" src="https://github.com/user-attachments/assets/f2d8fca5-eec8-464f-9741-ded8ccf4562d" />
 
 ---
 
 ## AI Team Recommendation
 
-> *(Add Recommendation Result Screenshot)*
+> <img width="946" height="494" alt="image" src="https://github.com/user-attachments/assets/b483faa0-1f35-4a3e-9a1a-0ce310f97a9b" />
 
 ---
 
 ## Team Analysis
 
-> *(Add Analysis Screenshot)*
+> <img width="950" height="488" alt="image" src="https://github.com/user-attachments/assets/b29b36cb-ff76-4064-9c7a-5e46c4cf7a17" />
 
 ---
 
